@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SECURE GATEWAY</title>
+    <link rel="stylesheet" href="/git/secure-web-app/public/style.css">
+</head>
+<body>
+
+    <canvas id="matrix-canvas"></canvas>
+
+    <div class="container">
+        <h1>>> SYSTEM_LOGIN</h1>
+
+        <div class="tabs">
+            <button id="tab-login" class="tab-btn active" onclick="showForm('login')">/AUTH</button>
+            <button id="tab-signup" class="tab-btn" onclick="showForm('signup')">/INIT_USER</button>
+        </div>
+
+        <div id="login-box">
+            <form action="/git/secure-web-app/public/dashboard.html" method="POST">
+                <div class="input-group">
+                    <label>IDENTITY:</label>
+                    <input type="text" name="username" required placeholder="User ID" oninput="validateInput(this)">
+                    <span class="verification-icon" id="username-check">✓</span>
+                </div>
+                <div class="input-group">
+                    <label>KEY:</label>
+                    <input type="password" name="password" id="p1" required placeholder="******" oninput="validateInput(this)">
+                    <span class="toggle-eye" onclick="togglePass('p1', this)">[👁]</span>
+                    <span class="verification-icon" id="password-check">✓</span>
+                </div>
+                <button type="submit">>> CONNECT</button>
+            </form>
+        </div>
+
+        <div id="signup-box" class="hidden">
+            <form action="/git/secure-web-app/public/dashboard.html" method="POST">
+                <div class="input-group">
+                    <label>NEW IDENTITY:</label>
+                    <input type="text" name="username" required oninput="validateInput(this)">
+                    <span class="verification-icon" id="signup-username-check">✓</span>
+                </div>
+                <div class="input-group">
+                    <label>SET KEY:</label>
+                    <input type="password" name="password" id="p2" required oninput="validateInput(this)">
+                    <span class="toggle-eye" onclick="togglePass('p2', this)">[👁]</span>
+                    <span class="verification-icon" id="signup-password-check">✓</span>
+                </div>
+                <button type="submit">>> REGISTER</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="/git/secure-web-app/public/script.js"></script>
+</body>
+</html>

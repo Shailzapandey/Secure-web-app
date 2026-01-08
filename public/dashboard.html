@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MAINFRAME ACCESS</title>
+    <link rel="stylesheet" href="/git/secure-web-app/public/style.css">
+    <style>
+        /* Dashboard specific override to make it wider */
+        .container { width: 600px; }
+        .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 20px;}
+        .card { border: 1px solid #004400; padding: 10px; background: rgba(0,0,0,0.5); }
+    </style>
+</head>
+<body>
+
+    <canvas id="matrix-canvas"></canvas>
+
+    <div class="container">
+        <h2>>> ACCESS_GRANTED</h2>
+        <p>WELCOME, AGENT <span style="color:white">{{USERNAME}}</span></p>
+        
+        <div class="grid">
+            <div class="card">
+                <h3>STATUS</h3>
+                <p class="blink">ONLINE</p>
+            </div>
+            <div class="card">
+                <h3>ENCRYPTION</h3>
+                <p>AES-256</p>
+            </div>
+            <div class="card">
+                <h3>SESSION ID</h3>
+                <p>#8X9-22</p>
+            </div>
+            <div class="card">
+                <h3>LOGS</h3>
+                <p>0 Threats Found</p>
+            </div>
+        </div>
+
+        <br>
+        <a href="/git/secure-web-app/public/index.html" class="btn">>> TERMINATE_SESSION (LOGOUT)</a>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const username = localStorage.getItem('username') || 'UNKNOWN';
+            const usernameSpan = document.querySelector('span');
+            if (usernameSpan) {
+                usernameSpan.textContent = username;
+            }
+        });
+    </script>
+    <script src="/git/secure-web-app/public/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,126 @@
+/* GLOBAL MATRIX THEME */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #000;
+  color: #0f0;
+  font-family: "Courier New", Courier, monospace;
+  overflow: hidden; /* Prevents scrollbars during rain */
+}
+
+/* THE MATRIX CANVAS (Background) */
+#matrix-canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: -1; /* Puts rain BEHIND everything */
+}
+
+/* CENTERED GLASS CONTAINER */
+.container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 400px;
+  background: rgba(0, 20, 0, 0.85); /* See-through black */
+  border: 1px solid #0f0;
+  box-shadow: 0 0 20px #0f0;
+  padding: 20px;
+  text-align: center;
+}
+
+/* HEADERS */
+h1,
+h2,
+h3 {
+  margin-top: 0;
+  border-bottom: 1px dashed #0f0;
+  padding-bottom: 10px;
+  text-transform: uppercase;
+}
+
+/* FORM ELEMENTS */
+.input-group {
+  margin: 15px 0;
+  text-align: left;
+  position: relative;
+}
+
+input {
+  width: 95%;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid #004400;
+  color: #fff;
+  font-size: 1.1em;
+  font-family: inherit;
+  padding: 5px;
+  outline: none;
+}
+
+input:focus {
+  border-bottom: 1px solid #0f0;
+}
+
+/* BUTTONS */
+button,
+.btn {
+  width: 100%;
+  padding: 10px;
+  background: #002200;
+  color: #0f0;
+  border: 1px solid #0f0;
+  font-weight: bold;
+  cursor: pointer;
+  font-family: inherit;
+  margin-top: 10px;
+  text-decoration: none;
+  display: inline-block;
+  box-sizing: border-box;
+}
+
+button:hover,
+.btn:hover {
+  background: #0f0;
+  color: #000;
+  box-shadow: 0 0 15px #0f0;
+}
+
+/* UTILITY */
+.hidden {
+  display: none;
+}
+.blink {
+  animation: blinker 1s linear infinite;
+}
+@keyframes blinker {
+  50% {
+    opacity: 0;
+  }
+}
+
+/* TOGGLE TABS */
+.tabs {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+.tab-btn {
+  width: 48%;
+  border: 1px solid #005500;
+  color: #005500;
+}
+.tab-btn.active {
+  border-color: #0f0;
+  color: #0f0;
+  background: #002200;
+}
+
+/* EYE ICON */
+.toggle-eye {
+  position: absolute;
+  right: 5px;
+  bottom: 5px;
+  cursor: pointer;
+}
