@@ -1,4 +1,4 @@
-<img width="1906" height="1096" alt="Screenshot 2026-02-12 222536" src="https://github.com/user-attachments/assets/0e9e3ce7-0a01-4764-be7d-81163f0518e4" /><img width="1906" height="1096" alt="Screenshot 2026-02-12 222536" src="https://github.com/user-attachments/assets/e2212260-04a0-4a2f-889c-89159ccdc5b1" /># Secure Auth System & Dashboard 🛡️
+# Secure Auth System & Dashboard 🛡️
 
 > A robust, security-focused web application built to demonstrate defense against common web vulnerabilities (OWASP Top 10).
 
